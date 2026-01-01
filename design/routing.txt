@@ -1,0 +1,36 @@
+Core Routes
+Homepage & Shopping
+
+/ - Homepage with featured chocolates, bestsellers, and promotions
+/shop or /products - Main product listing/catalog page
+/products/:id - Individual product detail page
+/categories/:category - Filter by category (dark, milk, white, truffles, etc.)
+/collections/:collection - Curated collections (gift boxes, seasonal, premium)
+
+User Account
+
+/account - Account dashboard
+/account/orders - Order history
+/account/orders/:orderId - Specific order details
+/account/profile - Profile settings
+/account/addresses - Saved addresses
+
+Shopping Flow
+
+/cart - Shopping cart
+/checkout - Checkout process (could have nested routes like /checkout/shipping, /checkout/payment)
+/order-confirmation/:orderId - Post-purchase confirmation
+
+Content Pages
+
+/about - About the chocolate company
+/contact - Contact form
+
+Utility
+
+/search?q=... - Search results
+/reviews - Customer reviews
+/faq - Frequently asked questions
+/login - Login page
+/register - Registration
+/forgot-password - Password reset

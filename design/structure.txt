@@ -1,0 +1,32 @@
+src/
+├── features/
+│   ├── products/
+│   │   └── productsSlice.js
+│   ├── cart/
+│   │   └── cartSlice.js
+│   ├── auth/
+│   │   └── authSlice.js
+│   ├── orders/
+│   │   └── ordersSlice.js
+│   └── user/
+│       └── userSlice.js
+├── pages/
+│   ├── Home/
+│   │   └── HomePage.jsx
+│   ├── Products/
+│   │   ├── Products.jsx
+│   │   ├── Catalog.jsx
+│   │   ├── Category.jsx
+│   │   └── ProductDetail.jsx
+│   ├── Account/
+│   │   ├── AccountDashboard.jsx
+│   │   ├── Orders.jsx
+│   │   ├── OrderDetail.jsx
+│   │   ├── Profile.jsx
+│   ├── Checkout/
+│   │   ├── CheckOutLayout.jsx
+│   │   ├── BillingInfo.jsx
+│   │   ├── Shipping.jsx
+│   │   └── Payment.jsx
+│   └── ...
+└── store.js
